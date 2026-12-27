@@ -46,6 +46,7 @@
 - [Pika](https://pika.art) — Creative video generation
 - [HeyGen](https://heygen.com) — AI avatar videos
 - [Synthesia](https://synthesia.io) — Training and explainer videos
+- [LobbyClip](https://www.lobbyclip.com/) — Short Hotel Lobby-style AI duo videos from two uploaded photos
 
 ---
 
