@@ -44,6 +44,7 @@
 - [Sora](https://openai.com/sora) — OpenAI text-to-video
 - [Runway](https://runwayml.com) — Professional AI video generation
 - [Pika](https://pika.art) — Creative video generation
+- [GenPlenty](https://genplenty.com/) — Generate a starting image and turn it into a short clip with a motion prompt
 - [HeyGen](https://heygen.com) — AI avatar videos
 - [Synthesia](https://synthesia.io) — Training and explainer videos
 
